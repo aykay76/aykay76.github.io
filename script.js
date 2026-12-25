@@ -1,6 +1,15 @@
 // Article data structure
 const articles = [
     {
+        id: 'week-51-2026',
+        title: 'Tech Week #51: 2026 - AI, Development, DevOps & Security News',
+        date: '2026-12-20',
+        description: 'This week in tech: Major advances in AI, software development trends, DevOps innovations, and security updates.',
+        categories: ['AI', 'Development', 'DevOps', 'Security'],
+        url: 'articles/week-51-2026.html'
+    },
+
+    {
         id: 'week-50-2026',
         title: 'Tech Week #50: 2026 - AI, Development, DevOps & Security News',
         date: '2026-12-13',
@@ -348,6 +357,7 @@ const articles = [
         categories: ['AI', 'Development', 'DevOps', 'Security'],
         url: 'articles/week-12-2026.html'
     }
+
 
 
 
